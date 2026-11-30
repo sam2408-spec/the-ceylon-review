@@ -16,7 +16,7 @@ const DEFAULT_IMAGE = SITE + '/icon-512.png';
 // Covers that the site swaps in on the client (see withPublishedCovers in src/firebase.ts).
 const COVER_OVERRIDES = {
   "art-un-solidarity-day-2026": "/images/solidarity/children.jpg",
-  "art-malaiyaha-tamils-two-hundred-years": "/images/malaiyaha/cover.jpg",
+  "art-malaiyaha-tamils-two-hundred-years": "/images/malaiyaha/pickers.jpg",
   'art-gaza-ceasefire-day-410': '/images/gaza-day-410-cover.jpg',
   'art-albanese-costa-rica': '/images/albanese-costa-rica-cover.jpg',
   'art-syu-maradana-solidarity': '/images/syu/banner.jpg',
