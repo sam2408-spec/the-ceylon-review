@@ -38,6 +38,7 @@ const KNOWN: Record<string, RegionId[]> = {
   'art-albanese-costa-rica': ['world'],
   'art-syu-maradana-solidarity': ['sri-lanka', 'palestine'],
   'art-un-solidarity-day-2026': ['palestine'],
+  'art-malaiyaha-tamils-two-hundred-years': ['sri-lanka'],
   'art-sunflower-circle-fundraiser': ['sri-lanka', 'palestine'],
 };
 
