@@ -317,3 +317,9 @@ npm run build
 ## ⚖️ License
 
 The Ceylon Review codebase is released under the **MIT License**. Investigative content and dispatches are published under sovereign public record guidelines.
+
+## Adding a new article
+
+1. Add the entry at the top of `INITIAL_ARTICLES` in `src/initialData.ts` (set `publishedAt` like `'December 3, 2026'`), and put photos in `public/images/<folder>/`.
+2. Run `node scripts/gen-articles.mjs` (also runs on build) so the share page, sitemap and RSS see it.
+3. Push to `main`. Nothing else is needed: any article in that file published within the last 45 days is shown to every reader automatically (`isRecentCodeArticle`).

@@ -37,6 +37,14 @@ export const INITIAL_WRITERS: Writer[] = [
   }
 ];
 
+// Articles written in this file go live for every reader automatically while they are recent
+// (45 days). No id list needs updating when a new article is added here. Older ones are left
+// alone so an article the editor deletes later does not come back.
+export const isRecentCodeArticle = (a: { publishedAt?: string }): boolean => {
+  const t = Date.parse(a.publishedAt || '');
+  return !isNaN(t) && Date.now() - t < 45 * 24 * 3600 * 1000;
+};
+
 export const INITIAL_ARTICLES: Article[] = [
   {
     id: 'art-gaza-storm-december',

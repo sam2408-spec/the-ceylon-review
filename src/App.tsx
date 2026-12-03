@@ -15,7 +15,7 @@ import PartnerPanel from './components/PartnerPanel';
 import SocialHandles from './components/SocialHandles';
 import GazaColumn from './components/GazaColumn';
 import NewsPortal from './components/NewsPortal';
-import { INITIAL_ARTICLES, INITIAL_WRITERS } from './initialData';
+import { INITIAL_ARTICLES, INITIAL_WRITERS, isRecentCodeArticle } from './initialData';
 import { Article, Writer, Category } from './types';
 import { Shield, Mail, Globe, Play, Film, ExternalLink, HelpCircle, Users, Settings } from 'lucide-react';
 import { 
@@ -282,7 +282,7 @@ export default function App() {
           });
           // Newly published articles show for every reader straight away, even before
           // the editor's sign-in has copied them into the cloud database.
-          const LIVE_FROM_CODE = ['art-sudan-drone-war', 'art-gaza-ceasefire-day-410', 'art-albanese-costa-rica', 'art-syu-maradana-solidarity', 'art-un-solidarity-day-2026', 'art-malaiyaha-tamils-two-hundred-years', 'art-gaza-storm-december'];
+          const LIVE_FROM_CODE = [...INITIAL_ARTICLES].filter(isRecentCodeArticle).reverse().map(a => a.id);
           for (const id of LIVE_FROM_CODE) {
             if (currentDeleted.includes(id)) continue;
             const fromCode = INITIAL_ARTICLES.find(a => a.id === id);
