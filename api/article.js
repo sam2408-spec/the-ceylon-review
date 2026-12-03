@@ -136,13 +136,22 @@ export default async function handler(req, res) {
   const target = valid ? `${SITE}/?article=${encodeURIComponent(id)}` : SITE + '/';
   const shareUrl = valid ? `${SITE}/share/${encodeURIComponent(id)}` : SITE + '/';
   const d = desc.length > 300 ? desc.slice(0, 297).trimEnd() + '…' : desc;
+  // Search results show about 60 characters of title and 160 of description, so the <title> and the
+  // meta description are shortened at a word boundary; share cards (og/twitter) keep the full text.
+  const cut = (t, max) => {
+    if (t.length <= max) return t;
+    const c = t.slice(0, max - 1);
+    return c.slice(0, c.lastIndexOf(' ') > max * 0.6 ? c.lastIndexOf(' ') : c.length).replace(/[\s,;:—–-]+$/, '') + '…';
+  };
+  const pageTitle = title === 'The Ceylon Review' ? title : (title + ' — The Ceylon Review').length <= 60 ? title + ' — The Ceylon Review' : cut(title, 60);
+  const metaDesc = cut(d, 160);
 
   // Best path: serve the real site page (index.html) with THIS article's tags swapped in.
   // Crawlers and people get the identical page, so there is no redirect for a crawler to follow
   // and nothing depends on recognising a crawler. The site's script then opens the article.
   const tags = [
-    `<title>${esc(title === 'The Ceylon Review' ? title : title + ' — The Ceylon Review')}</title>`,
-    `<meta name="description" content="${esc(d)}" />`,
+    `<title>${esc(pageTitle)}</title>`,
+    `<meta name="description" content="${esc(metaDesc)}" />`,
     `<link rel="canonical" href="${esc(shareUrl)}" />`,
     `<meta property="og:type" content="article" />`,
     `<meta property="og:site_name" content="The Ceylon Review" />`,
@@ -201,8 +210,8 @@ export default async function handler(req, res) {
 <html lang="en"><head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>${esc(title === "The Ceylon Review" ? title : title + " — The Ceylon Review")}</title>
-<meta name="description" content="${esc(d)}" />
+<title>${esc(pageTitle)}</title>
+<meta name="description" content="${esc(metaDesc)}" />
 <link rel="canonical" href="${esc(shareUrl)}" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="The Ceylon Review" />
