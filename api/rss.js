@@ -42,7 +42,7 @@ export default async function handler(req, res) {
     .slice(0, 30);
 
   const last = items.find((a) => a.iso);
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n` +
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n` +
     `<title>The Ceylon Review</title>\n<link>${SITE}/</link>\n` +
     `<description>An independent publication on law, human rights and global justice, from Sri Lanka.</description>\n<language>en</language>\n` +
     `<atom:link href="${SITE}/rss.xml" rel="self" type="application/rss+xml" />\n` +

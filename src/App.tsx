@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useMemo } from 'react';
 import Header from './components/Header';
 import RegionTabs from './components/RegionTabs';
 import RegionPage from './components/RegionPage';
@@ -57,7 +57,7 @@ export default function App() {
   });
 
   // --- Persistent Storage State Hydration ---
-  const [articles, setArticles] = useState<Article[]>(() => {
+  const [articlesRaw, setArticles] = useState<Article[]>(() => {
     const deletedIds: string[] = (() => {
       try {
         const d = localStorage.getItem('the_ceylon_review_deleted_articles_v2');
@@ -100,25 +100,16 @@ export default function App() {
       return art;
     });
 
-    // Force 'art-manufactured-silence' to be exactly at index 1 (the second article) if not deleted
-    if (!deletedIds.includes('art-manufactured-silence')) {
-      const silenceArticleIndex = loadedArticles.findIndex(art => art.id === 'art-manufactured-silence');
-      let silenceArticle = silenceArticleIndex !== -1 
-        ? loadedArticles[silenceArticleIndex] 
-        : INITIAL_ARTICLES.find(art => art.id === 'art-manufactured-silence');
-
-      if (silenceArticle) {
-        let updated = [...loadedArticles];
-        if (silenceArticleIndex !== -1) {
-          updated.splice(silenceArticleIndex, 1);
-        }
-        updated.splice(1, 0, silenceArticle);
-        return updated;
-      }
-    }
-
     return loadedArticles;
   });
+
+  // Newest first, always. Order is worked out from the publish date, so a new article
+  // goes to the top (and into "Active Current Coverage") with no other step.
+  const articles = useMemo(() => {
+    const rank = (a: Article) => { const i = INITIAL_ARTICLES.findIndex(x => x.id === a.id); return i === -1 ? 9999 : i; };
+    const time = (a: Article) => { const t = Date.parse(a.publishedAt || ''); return isNaN(t) ? 0 : t; };
+    return [...articlesRaw].sort((x, y) => time(y) - time(x) || rank(x) - rank(y));
+  }, [articlesRaw]);
 
   const [writers, setWriters] = useState<Writer[]>(() => {
     // Clear legacy storage cache containing deleted profiles
