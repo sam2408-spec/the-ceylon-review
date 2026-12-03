@@ -594,9 +594,6 @@ export default function ArticleDetailModal({
                       <p className="font-serif font-bold text-base md:text-lg text-stone-900 mt-1">{author?.name || editorName}</p>
                       <p className="font-mono text-[10px] text-stone-600 font-bold">{author?.role || 'Chief Editor'}</p>
                     </div>
-                    <p className="hidden md:block font-sans text-xs text-stone-700 leading-relaxed border-t border-[#7a1f2b]/20 pt-3">
-                      {author?.bio || editorBio}
-                    </p>
                   </div>
                 ) : (
                   <div className="flex flex-row md:flex-col items-center md:items-start text-left space-y-0 md:space-y-3 gap-4 md:gap-0 sticky top-24" id="staff-profile-card">
@@ -607,9 +604,6 @@ export default function ArticleDetailModal({
                       <p className="font-mono text-[9px] text-[#7a1f2b] tracking-wider uppercase font-bold">STAFF REPORT</p>
                       <p className="font-serif font-bold text-base text-stone-900 mt-1">Ceylon Review Staff</p>
                     </div>
-                    <p className="hidden md:block font-sans text-xs text-stone-700 leading-normal border-t border-[#7a1f2b]/20 pt-3">
-                      Sourced through verified official channels, constitutional archives, and public interest dispatches.
-                    </p>
                   </div>
                 )}
               </div>
