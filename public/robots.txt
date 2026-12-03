@@ -3,3 +3,4 @@ Allow: /
 Disallow: /api/
 
 Sitemap: https://www.theceylonreview.lk/sitemap.xml
+Sitemap: https://www.theceylonreview.lk/news-sitemap.xml

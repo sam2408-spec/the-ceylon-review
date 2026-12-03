@@ -1,3 +1,6 @@
+import { articles as CODE_ARTICLES, writers as CODE_WRITERS } from './_data.js';
+import { articleBlock, articleJsonLd, STATIC_CSS } from './_render.js';
+
 // Vercel serverless function: GET /share/:id  (rewritten to /api/article?id=:id)
 // Returns a small HTML page with Open Graph / Twitter tags for one article, so a shared
 // link shows that article's title, summary and cover image in WhatsApp, Facebook, X, etc.
@@ -88,6 +91,9 @@ export default async function handler(req, res) {
   let title = 'The Ceylon Review';
   let desc = 'An independent publication on law, human rights and global justice, from Sri Lanka.';
   let image = DEFAULT_IMAGE;
+  const code = valid ? CODE_ARTICLES.find((x) => x.id === id) : null;
+  let article = code ? { ...code } : null;
+  let author = code ? CODE_WRITERS[code.authorId] || '' : '';
 
   if (valid && FALLBACK[id]) {
     title = FALLBACK[id].t;
@@ -106,10 +112,21 @@ export default async function handler(req, res) {
         title = str('title') || title;
         desc = str('summary') || str('subtitle') || desc;
         let img = str('imageUrl');
+        if (!article) {
+          // Not in the code's own list: build the page from the cloud copy.
+          const paras = (f.content && f.content.arrayValue && f.content.arrayValue.values || []).map((v) => v.stringValue || '').filter(Boolean);
+          article = { id, title: str('title'), subtitle: str('subtitle'), summary: str('summary'), content: paras, publishedAt: str('publishedAt'), category: str('category'), authorId: str('authorId') };
+          try {
+            const wr = await fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/${cfg.firestoreDatabaseId}/documents/writers/${encodeURIComponent(article.authorId)}?key=${cfg.apiKey}`, { signal: AbortSignal.timeout(4000) });
+            if (wr.ok) author = ((await wr.json()).fields || {}).name?.stringValue || '';
+          } catch { /* byline falls back to the publication name */ }
+        }
         if (COVER_OVERRIDES[id] && (!img || img.includes('images.unsplash.com'))) img = COVER_OVERRIDES[id];
         image = absolute(img);
+        if (article && code) { title = code.title; desc = code.summary || code.subtitle || desc; }
       }
       else if (COVER_OVERRIDES[id]) image = absolute(COVER_OVERRIDES[id]);
+      if (code && !COVER_OVERRIDES[id] && image === DEFAULT_IMAGE && code.imageUrl) image = absolute(code.imageUrl);
     } catch {
       /* fall back to the article's own cover where known, else site defaults */
       if (COVER_OVERRIDES[id]) image = absolute(COVER_OVERRIDES[id]);
@@ -149,7 +166,14 @@ export default async function handler(req, res) {
             .replace(/<title>[\s\S]*?<\/title>/i, '')
             .replace(/<link\s+rel="canonical"[^>]*>/gi, '')
             .replace(/<meta\s+(?:name|property)="(?:description|og:[^"]*|twitter:[^"]*)"[^>]*>/gi, '')
-            .replace(/<\/head>/i, `    ${tags}\n  </head>`);
+            .replace(/<\/head>/i, `    ${tags}\n    ${article ? articleJsonLd(article, author, image, shareUrl) + '\n    ' + STATIC_CSS : ''}\n  </head>`);
+          // Real article text in the delivered HTML. The site replaces it as soon as it loads.
+          if (article && article.content.length) {
+            const block = `<!--seo-article-->${articleBlock(article, author, image === DEFAULT_IMAGE ? '' : image)}<!--/seo-article-->`;
+            page = /<!--seo-home-->/.test(page)
+              ? page.replace(/<!--seo-home-->[\s\S]*?<!--\/seo-home-->/, block)
+              : page.replace(/<div id="root">\s*<\/div>/, `<div id="root">${block}</div>`);
+          }
           res.setHeader('Content-Type', 'text/html; charset=utf-8');
           res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300, stale-while-revalidate=3600');
           res.status(200).send(page);

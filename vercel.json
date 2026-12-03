@@ -4,6 +4,8 @@
   "framework": "vite",
   "rewrites": [
     { "source": "/share/:id", "destination": "/api/article?id=:id" },
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" },
+    { "source": "/news-sitemap.xml", "destination": "/api/sitemap?type=news" },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
