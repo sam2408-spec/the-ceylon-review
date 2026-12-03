@@ -42,7 +42,9 @@ export default async function handler(req, res) {
   if (news) {
     // Google News only reads articles from the last two days.
     const cutoff = Date.now() - 2 * 24 * 3600 * 1000;
-    const recent = withDate.filter((a) => a.iso && Date.parse(a.iso) >= cutoff);
+    let recent = withDate.filter((a) => a.iso && Date.parse(a.iso) >= cutoff);
+    // An empty file makes Search Console report "Missing XML tag", so when nothing is recent the newest article is listed.
+    if (!recent.length) recent = withDate.filter((a) => a.iso).slice(0, 1);
     xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n` +
       recent.map((a) => `  <url><loc>${esc(SITE + '/share/' + a.id)}</loc><news:news><news:publication><news:name>The Ceylon Review</news:name><news:language>en</news:language></news:publication><news:publication_date>${esc(a.iso)}</news:publication_date><news:title>${esc(a.title)}</news:title></news:news></url>\n`).join('') + '</urlset>\n';
   } else {
