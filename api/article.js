@@ -133,6 +133,9 @@ export default async function handler(req, res) {
     }
   }
 
+  // An article that exists only in code (no cloud copy yet) still needs its own title and summary.
+  if (code) { title = code.title; desc = code.summary || code.subtitle || desc; }
+
   const target = valid ? `${SITE}/?article=${encodeURIComponent(id)}` : SITE + '/';
   const shareUrl = valid ? `${SITE}/share/${encodeURIComponent(id)}` : SITE + '/';
   const d = desc.length > 300 ? desc.slice(0, 297).trimEnd() + '…' : desc;
