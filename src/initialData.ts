@@ -123,7 +123,7 @@ export const INITIAL_ARTICLES: Article[] = [
     authorId: 'w-sameera',
     publishedAt: 'December 5, 2026',
     category: 'Politics',
-    imageUrl: '',
+    imageUrl: '/images/libya/libya-map-flag.jpg',
     readTime: '23 min read',
     isCurrent: true,
     isFeatured: false,
