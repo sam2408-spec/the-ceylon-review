@@ -280,6 +280,8 @@ export default function App() {
             if (!fromCode) continue;
             const at = cleanedArticles.findIndex(a => a.id === id);
             if (at === -1) cleanedArticles.unshift(fromCode);
+            // A cloud copy saved before its cover image was added picks the cover up from the code copy.
+            else if (!cleanedArticles[at].imageUrl && fromCode.imageUrl) cleanedArticles[at] = { ...cleanedArticles[at], imageUrl: fromCode.imageUrl };
             // A cloud copy saved before sources were named is shown in its revised form.
             else if (cleanedArticles[at].content?.some(c => c.startsWith('Egypt (claim, backed by satellite imagery)'))) cleanedArticles[at] = { ...cleanedArticles[at], content: fromCode.content };
           }
