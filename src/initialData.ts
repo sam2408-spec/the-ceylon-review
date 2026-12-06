@@ -93,7 +93,7 @@ export const INITIAL_ARTICLES: Article[] = [
     authorId: 'w-sameera',
     publishedAt: 'December 6, 2026',
     category: 'Human Rights',
-    imageUrl: '',
+    imageUrl: '/images/palestine-week/children-in-camp.jpg',
     readTime: '9 min read',
     isCurrent: true,
     isFeatured: false,
