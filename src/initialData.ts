@@ -261,7 +261,7 @@ export const INITIAL_ARTICLES: Article[] = [
     authorId: 'w-sameera',
     publishedAt: 'December 8, 2026',
     category: 'International Law',
-    imageUrl: '',
+    imageUrl: '/images/drones/drone-cover.jpg',
     readTime: '8 min read',
     isCurrent: true,
     isFeatured: false,
