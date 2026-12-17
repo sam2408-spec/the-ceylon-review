@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Clock, Heart, Lock, Unlock, Mail, Cloud, LogIn, LogOut, CheckCircle2 } from 'lucide-react';
 import { User } from 'firebase/auth';
-import RotatingEarth from './RotatingEarth';
 import SubscribeModal from './SubscribeModal';
 
 interface HeaderProps {
@@ -193,7 +192,7 @@ export default function Header({
           id="main-newspaper-logo"
         >
           <div className="flex flex-col md:flex-row items-center gap-3 md:gap-5">
-            <RotatingEarth size={120} showLabels={false} className="shrink-0" />
+            <img src="/logo-c.png" alt="The Ceylon Review" width={104} height={104} className="shrink-0 h-20 w-20 md:h-[104px] md:w-[104px]" />
             <div className="flex items-center gap-3 sm:gap-4">
               <div className="hidden sm:block w-6 md:w-8 h-[2px] bg-[#9b2c3b]" />
               <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl font-black tracking-tight text-stone-900 uppercase leading-none">
