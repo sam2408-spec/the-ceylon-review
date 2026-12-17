@@ -193,7 +193,7 @@ export default function Header({
           className="cursor-pointer select-none group flex flex-col items-center justify-center my-2 hover:opacity-95 transition-opacity" 
           id="main-newspaper-logo"
         >
-          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6">
+          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-14 md:gap-20">
             <RotatingEarth size={104} showLabels={false} className="shrink-0" />
             <h1 className="m-0 text-[32px] sm:text-[40px] md:text-[52px]"><Logo /></h1>
           </div>
