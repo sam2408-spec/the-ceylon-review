@@ -210,6 +210,9 @@ function withPublishedCovers(a: Article): Article {
     const fresh = INITIAL_ARTICLES.find((x) => x.id === a.id);
     if (fresh?.imageUrl) return { ...a, imageUrl: fresh.imageUrl };
   }
+  if (a.id === 'art-fergie-chambers' && (!a.imageUrl || a.imageUrl.includes('images.unsplash.com'))) {
+    a = { ...a, imageUrl: '/images/chambers/chambers-cover.jpg' };
+  }
   if (a.id === 'art-colonial-law') {
     let out = a;
     const marker = '[[image:/images/psta-protest-parliament.jpg|A march near Parliament in Colombo on 4 November 2026. One placard reads “PSTA: Military Given Police Power.”]]';
