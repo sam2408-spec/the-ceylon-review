@@ -282,6 +282,8 @@ export default function App() {
             if (at === -1) cleanedArticles.unshift(fromCode);
             // A cloud copy saved before its cover image was added picks the cover up from the code copy.
             else if (!cleanedArticles[at].imageUrl && fromCode.imageUrl) cleanedArticles[at] = { ...cleanedArticles[at], imageUrl: fromCode.imageUrl };
+            // A cloud copy of the NAZA screening article saved with photo credits is shown without them.
+            else if (cleanedArticles[at].content?.some(c => c.includes('Photo: Sameera Mahboobdeen and comrades'))) cleanedArticles[at] = { ...cleanedArticles[at], content: fromCode.content, imageUrl: fromCode.imageUrl };
             // A cloud copy saved before sources were named is shown in its revised form.
             else if (cleanedArticles[at].content?.some(c => c.startsWith('Egypt (claim, backed by satellite imagery)'))) cleanedArticles[at] = { ...cleanedArticles[at], content: fromCode.content };
           }
