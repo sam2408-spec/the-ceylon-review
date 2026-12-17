@@ -1,3 +1,4 @@
+import Logo from './Logo';
 import React, { useEffect, useState } from 'react';
 import { Clock, Heart, Lock, Unlock, Mail, Cloud, LogIn, LogOut, CheckCircle2 } from 'lucide-react';
 import { User } from 'firebase/auth';
@@ -191,9 +192,7 @@ export default function Header({
           className="cursor-pointer select-none group flex flex-col items-center justify-center my-2 hover:opacity-95 transition-opacity" 
           id="main-newspaper-logo"
         >
-          <h1 className="m-0">
-            <img src="/logo-standard-notagline.png" alt="The Ceylon Review" width={1456} height={443} className="h-20 sm:h-24 md:h-32 w-auto" />
-          </h1>
+          <h1 className="m-0 text-[34px] sm:text-[44px] md:text-[60px]"><Logo /></h1>
           <p className="font-mono text-[9px] sm:text-[10px] md:text-[11px] tracking-[0.25em] sm:tracking-[0.35em] text-[#8a2432] mt-2.5 uppercase font-extrabold text-center">
             Law, Human Rights & Global Justice • Independent Ceylon Perspectives
           </p>
