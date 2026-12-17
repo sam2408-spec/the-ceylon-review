@@ -191,16 +191,9 @@ export default function Header({
           className="cursor-pointer select-none group flex flex-col items-center justify-center my-2 hover:opacity-95 transition-opacity" 
           id="main-newspaper-logo"
         >
-          <div className="flex flex-col md:flex-row items-center gap-3 md:gap-5">
-            <img src="/logo-c.png" alt="The Ceylon Review" width={104} height={104} className="shrink-0 h-20 w-20 md:h-[104px] md:w-[104px]" />
-            <div className="flex items-center gap-3 sm:gap-4">
-              <div className="hidden sm:block w-6 md:w-8 h-[2px] bg-[#9b2c3b]" />
-              <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl font-black tracking-tight text-stone-900 uppercase leading-none">
-                the ceylon review
-              </h1>
-              <div className="hidden sm:block w-6 md:w-8 h-[2px] bg-[#9b2c3b]" />
-            </div>
-          </div>
+          <h1 className="m-0">
+            <img src="/logo-standard-notagline.png" alt="The Ceylon Review" width={1456} height={443} className="h-20 sm:h-24 md:h-32 w-auto" />
+          </h1>
           <p className="font-mono text-[9px] sm:text-[10px] md:text-[11px] tracking-[0.25em] sm:tracking-[0.35em] text-[#8a2432] mt-2.5 uppercase font-extrabold text-center">
             Law, Human Rights & Global Justice • Independent Ceylon Perspectives
           </p>
