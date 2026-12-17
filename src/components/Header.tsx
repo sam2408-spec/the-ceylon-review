@@ -1,4 +1,5 @@
 import Logo from './Logo';
+import RotatingEarth from './RotatingEarth';
 import React, { useEffect, useState } from 'react';
 import { Clock, Heart, Lock, Unlock, Mail, Cloud, LogIn, LogOut, CheckCircle2 } from 'lucide-react';
 import { User } from 'firebase/auth';
@@ -192,7 +193,10 @@ export default function Header({
           className="cursor-pointer select-none group flex flex-col items-center justify-center my-2 hover:opacity-95 transition-opacity" 
           id="main-newspaper-logo"
         >
-          <h1 className="m-0 text-[34px] sm:text-[44px] md:text-[60px]"><Logo /></h1>
+          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6">
+            <RotatingEarth size={112} showLabels={false} className="shrink-0" />
+            <h1 className="m-0 text-[34px] sm:text-[44px] md:text-[60px]"><Logo /></h1>
+          </div>
           <p className="font-mono text-[9px] sm:text-[10px] md:text-[11px] tracking-[0.25em] sm:tracking-[0.35em] text-[#8a2432] mt-2.5 uppercase font-extrabold text-center">
             Law, Human Rights & Global Justice • Independent Ceylon Perspectives
           </p>
