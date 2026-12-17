@@ -129,7 +129,7 @@ const REVISION_MARKERS: Record<string, string[]> = {
   'art-fergie-chambers': ['five-year-old son', 'linking the Tunisian money to Hamas', 'leads the polls'],
   'art-gaza-floods': ['run by Hamas', 'blames Hamas'],
   'art-saleh-aljafarawi': ['Many reports say he was shot', 'Wikipedia (biographical'],
-  'art-naza-colombo-screening-solidarity-day': ['Photo: Sameera Mahboobdeen and comrades'],
+  'art-naza-colombo-screening-solidarity-day': ['Photo: Sameera Mahboobdeen and comrades', 'Supporters of Palestine at the Majestic'],
 };
 // Articles permanently removed by the editor (23 Nov 2026). Hidden for every visitor, and deleted
 // from Firestore the next time the editor loads the site while signed in.
