@@ -13,7 +13,7 @@ export function LogoMark({ className = '', light = false }: { className?: string
   };
   const d = `M ${pt(R, 40)} A ${R} ${R} 0 1 1 ${pt(R, 320)} L ${pt(r, 320)} A ${r} ${r} 0 1 0 ${pt(r, 40)} Z`;
   return (
-    <svg viewBox="30 30 440 460" className={className} style={{ height: '3.05em', width: 'auto', flexShrink: 0 }} aria-hidden="true" focusable="false">
+    <svg viewBox="26 26 448 468" className={className} style={{ height: '3.05em', width: 'auto', flexShrink: 0 }} aria-hidden="true" focusable="false">
       <path d={d} fill={light ? '#ffffff' : '#7a1f2b'} />
       <circle cx={cx + 90} cy={cy} r={50} fill={light ? '#141414' : '#14264a'} />
     </svg>
@@ -28,7 +28,7 @@ export default function Logo({ light = false, tagline = false, className = '' }:
       role="img"
       aria-label="The Ceylon Review"
       className={className}
-      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45em', lineHeight: 1, userSelect: 'none', fontFamily: "'Anton', 'Arial Narrow', Impact, sans-serif" }}
+      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45em', lineHeight: 1, userSelect: 'none', textAlign: 'left', fontFamily: "'Anton', 'Arial Narrow', Impact, sans-serif" }}
     >
       <LogoMark light={light} />
       <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'stretch' }}>
