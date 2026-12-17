@@ -1,34 +1,7 @@
 // GET /sitemap.xml (and /news-sitemap.xml) — built from the code's article list plus the cloud database.
 import { articles as CODE } from './_data.js';
 import { SITE, esc, isoDate, absolute } from './_render.js';
-
-const cfg = {
-  projectId: 'gen-lang-client-0240728514',
-  firestoreDatabaseId: 'ai-studio-theceylonreview-8f6bff53-af7a-4544-86a1-73cbef1af2f1',
-  apiKey: 'AIzaSyAQa2UZ3VCtUEe7CYx1vtWt6XFgRRLb9cM',
-};
-const REMOVED = new Set(['art-sovereign-debt-default', 'art-galle-face-precedents', 'art-surveillance-shadows']);
-
-async function cloudArticles() {
-  const out = [];
-  let token = '';
-  try {
-    for (let i = 0; i < 5; i++) {
-      const url = `https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/${cfg.firestoreDatabaseId}/documents/articles?pageSize=100&key=${cfg.apiKey}` + (token ? `&pageToken=${encodeURIComponent(token)}` : '');
-      const r = await fetch(url, { signal: AbortSignal.timeout(6000) });
-      if (!r.ok) break;
-      const j = await r.json();
-      for (const d of j.documents || []) {
-        const f = d.fields || {};
-        const s = (k) => (f[k] && f[k].stringValue) || '';
-        out.push({ id: d.name.split('/').pop(), title: s('title'), publishedAt: s('publishedAt') });
-      }
-      token = j.nextPageToken || '';
-      if (!token) break;
-    }
-  } catch { /* the code's own list is enough */ }
-  return out;
-}
+import { cloudArticles, REMOVED } from './_cloud.js';
 
 export default async function handler(req, res) {
   const news = /news/.test(String(req.query.type || '')) || /news-sitemap/.test(req.url || '');

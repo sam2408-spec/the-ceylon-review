@@ -7,6 +7,7 @@
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
     { "source": "/news-sitemap.xml", "destination": "/api/sitemap?type=news" },
     { "source": "/rss.xml", "destination": "/api/rss" },
+    { "source": "/llms.txt", "destination": "/api/llms" },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
