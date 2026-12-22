@@ -85,6 +85,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "[[image:/images/drone-protest/speakers-media.jpg|Speakers and protesters before the cameras outside the Fort Railway Station.|]]",
       "[[image:/images/drone-protest/woman-speaks.jpg|A woman addresses reporters at the protest.|]]",
       "[[image:/images/drone-protest/speaker-banner.jpg|A speaker in front of the banner at Fort.|]]",
+      "[[image:/images/drone-protest/speaker-close.jpg|A speaker addresses the media at the Fort protest, with protesters and the banner behind.|]]",
       "[[image:/images/drone-protest/crowd-woman.jpg|Protesters and speakers gathered on the pavement at Fort.|]]",
       "V. The States that said no",
       "Sri Lanka is not the first government to be asked what it will and will not buy from Israel, and others have answered in law. The United Nations Special Rapporteur on the occupied Palestinian territories recorded in October 2025 that, since October 2023, only Belize, Bolivia, Colombia and Nicaragua had suspended diplomatic relations with Israel, and that Bahrain, Chad, Chile, Honduras, Jordan, Türkiye and South Africa had downgraded theirs.",
