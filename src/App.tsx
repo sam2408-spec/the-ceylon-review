@@ -15,7 +15,7 @@ import PartnerPanel from './components/PartnerPanel';
 import SocialHandles from './components/SocialHandles';
 import GazaColumn from './components/GazaColumn';
 import NewsPortal from './components/NewsPortal';
-import { INITIAL_ARTICLES, INITIAL_WRITERS, isRecentCodeArticle } from './initialData';
+import { INITIAL_ARTICLES, INITIAL_WRITERS, isRecentCodeArticle, CODE_WINS_IDS } from './initialData';
 import { Article, Writer, Category } from './types';
 import { Shield, Mail, Globe, Play, Film, ExternalLink, HelpCircle, Users, Settings } from 'lucide-react';
 import { 
@@ -91,6 +91,11 @@ export default function App() {
         }
       });
     }
+
+    loadedArticles = loadedArticles.map(art => {
+      const fc = CODE_WINS_IDS.includes(art.id) ? INITIAL_ARTICLES.find(x => x.id === art.id) : undefined;
+      return fc ? { ...art, title: fc.title, subtitle: fc.subtitle, summary: fc.summary, content: fc.content, imageUrl: fc.imageUrl } : art;
+    });
 
     // Ensure all articles point to Sameera Mahboobdeen if previously assigned to deleted profiles
     loadedArticles = loadedArticles.map(art => {
@@ -280,6 +285,7 @@ export default function App() {
             if (!fromCode) continue;
             const at = cleanedArticles.findIndex(a => a.id === id);
             if (at === -1) cleanedArticles.unshift(fromCode);
+            else if (CODE_WINS_IDS.includes(id)) cleanedArticles[at] = { ...cleanedArticles[at], title: fromCode.title, subtitle: fromCode.subtitle, summary: fromCode.summary, content: fromCode.content, imageUrl: fromCode.imageUrl };
             // A cloud copy saved before its cover image was added picks the cover up from the code copy.
             else if (!cleanedArticles[at].imageUrl && fromCode.imageUrl) cleanedArticles[at] = { ...cleanedArticles[at], imageUrl: fromCode.imageUrl };
             // A cloud copy of the NAZA screening article saved with photo credits is shown without them.

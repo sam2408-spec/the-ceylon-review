@@ -691,6 +691,17 @@ export default function ArticleDetailModal({
                       );
                     }
 
+                    // Inline video: [[video:/path.mp4|caption]]
+                    if (paragraph.startsWith('[[video:')) {
+                      const [vsrc, vcaption] = paragraph.slice(8, -2).split('|');
+                      return (
+                        <figure key={index} className="my-8">
+                          <video src={vsrc} controls playsInline preload="metadata" className="w-full max-w-sm mx-auto rounded border border-stone-300 shadow bg-black" />
+                          <figcaption className="mt-2 text-sm text-stone-600 leading-snug">{vcaption}</figcaption>
+                        </figure>
+                      );
+                    }
+
                     // If paragraph is a blockquote (starts with a quotation mark)
                     if (paragraph.startsWith('“') || paragraph.startsWith('"')) {
                       return (

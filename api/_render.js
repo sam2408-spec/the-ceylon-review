@@ -30,6 +30,9 @@ export function bodyHtml(content) {
     if (img) {
       const cap = [img[2], img[3]].filter(Boolean).join(' ');
       out.push(`<figure><img src="${esc(absolute(img[1]))}" alt="${esc(img[2] || '')}" loading="lazy" />${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`);
+    } else if (/^\[\[video:/.test(c)) {
+      const v = c.match(/^\[\[video:([^|\]]+)\|?([^\]]*)\]\]$/);
+      if (v) out.push(`<figure><video src="${esc(absolute(v[1]))}" controls preload="metadata"></video>${v[2] ? `<figcaption>${esc(v[2])}</figcaption>` : ''}</figure>`);
     } else if (/^FLOWCHART:/.test(c)) {
       const [head, ...rows] = c.split('\n');
       out.push(`<h3>${esc(head.replace(/^FLOWCHART:\s*/, ''))}</h3><ul>${rows.filter(Boolean).map((r) => `<li>${esc(r)}</li>`).join('')}</ul>`);
