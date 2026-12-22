@@ -41,7 +41,7 @@ export const INITIAL_WRITERS: Writer[] = [
 // (45 days). No id list needs updating when a new article is added here. Older ones are left
 // alone so an article the editor deletes later does not come back.
 // Articles whose text and photos are kept in code: a copy saved earlier in the browser or the cloud never hides a newer version.
-export const CODE_WINS_IDS = ['art-drone-protest-neutrality-complicity'];
+export const CODE_WINS_IDS = ['art-drone-protest-neutrality-complicity', 'art-gaza-22-december-2026-strikes-tents-hospitals'];
 
 export const isRecentCodeArticle = (a: { publishedAt?: string }): boolean => {
   const t = Date.parse(a.publishedAt || '');
@@ -49,6 +49,51 @@ export const isRecentCodeArticle = (a: { publishedAt?: string }): boolean => {
 };
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    id: "art-gaza-22-december-2026-strikes-tents-hospitals",
+    title: "Palestine, 22 December 2026: Strikes Under a Ceasefire, Tents Under Water, and Hospitals Running Short",
+    subtitle: "Three killed in Al-Tuffah, among them a woman and a girl. An infant dead of cold in a tent in Al-Mawasi. A Red Crescent field hospital flooded. Aid trucks reported down from about 94 a day to 27. And in Gaza City, rescuers recovering the Arafat family.",
+    summary: "Field report from Gaza on 22 December 2026: strikes in Al-Tuffah and Nuseirat under the ceasefire, an infant dead of cold in Al-Mawasi, flooded camps and a flooded Red Crescent field hospital, falling aid deliveries, and the recovery of the Arafat family.",
+    content: [
+      "Moataz Abdul Karim Hafez Abu Taha was an infant living in a tent in Al-Mawasi, Khan Younis. The cold killed him. Around him, as a new winter storm approaches, most displacement camps have become pools of rainwater mixed with sewage, and most tents across the Gaza Strip are no longer fit to use.",
+      "This is the record of Gaza as the correspondents of The Ceylon Review reported it on 22 December 2026, together with events of the preceding days that they carried. Where a name is given, it is the name of a person.",
+      "[[image:/images/gaza-22-dec/rubble-camp.jpg|Tents and washing lines among the ruins of destroyed buildings at a displacement site in Gaza.|]]",
+      "I. The strikes",
+      "An Israeli airstrike hit a site reported as the “IPC” headquarters on Abu Hajar Street, near Al-Mahatta Park in the Al-Tuffah neighbourhood, northeast of Gaza City. Three Palestinians were killed, including a woman and a girl, and others were wounded. In a strike in Al-Tuffah on Monday 21 December, on a closed UNRWA facility where displaced families were sheltering, Gaza’s Civil Defence recovered the bodies of a man, a woman and a child.",
+      "KILLED, AS REPORTED:\nAaed Mansour Abed, 39, in a strike on a residential apartment in the Saqallah Building, opposite the Shawa and Housari Tower, west of Gaza City.\nZiad Issam Al-Salhi, in a strike on Nuseirat refugee camp, central Gaza.\nMuhammad Ata Issa Jarbouh, of wounds from a strike on Friday evening in Al-Mawasi, Khan Younis.",
+      "FIRE AND INCURSIONS, AS REPORTED:\nHalawa displacement camp, north of Gaza City: a girl is critically wounded by Israeli fire.\nSouth of Khan Younis: military vehicles fire heavily toward tents of displaced people.\nNortheastern outskirts of Khan Younis: forces drop booby-trapped boxes onto civilian homes.\nEast of Gaza City: tanks fire several shells.\nEast of the Al-Sikka area, toward Batn Al-Sameen: heavy, continuous tank fire.\nSouth of Al-Masdar village: military vehicles advance under gunfire and artillery.\nEast of Deir al-Balah: heavy gunfire from military vehicles.\nAl-Bassa area, west of Deir al-Balah: four wounded reach Al-Aqsa Martyrs Hospital, among them a woman in critical condition.",
+      "II. The rain",
+      "At the Palestine Red Crescent Society field hospital in Al-Mawasi, every facility has been flooded. Abu Rashid Pool in Gaza is 94 per cent full, with the water less than half a metre from spilling over.",
+      "[[image:/images/gaza-22-dec/puddles.jpg|Standing water and mud between tents at a displacement site in Gaza.|]]",
+      "Moataz was not the only child the cold has taken. By 21 December, a fourth infant had died of the cold this winter. By 5 December, three successive storms since 7 November had affected more than 220,000 displaced Palestinians and flooded or damaged 103,630 tents, according to Gaza’s Government Media Office. Mahmoud Basal, spokesperson for Gaza’s Civil Defence, has warned that temporary measures are no longer enough for families living in tents.",
+      "[[image:/images/gaza-22-dec/child-tent.jpg|A displaced child sits at the entrance of a tent marked with the UNICEF logo.|]]",
+      "Families are living in torn tents. Municipalities cannot answer residents’ urgent appeals because their resources and infrastructure have collapsed. Israeli forces continue to restrict the crossings and refuse entry to essential shelter supplies, according to the correspondents’ reports.",
+      "[[image:/images/gaza-22-dec/tent-sand.jpg|A tent weighed down with sand and plastic sheeting after the rain.|]]",
+      "[[image:/images/gaza-22-dec/tent-torn.jpg|The inside of a tent, its fabric torn and pierced with holes.|]]",
+      "[[image:/images/gaza-22-dec/channel.jpg|A channel cut through the sand by floodwater at a displacement site, with children and men at its edge.|]]",
+      "[[image:/images/gaza-22-dec/flowing.jpg|Water running through a camp, where people clear debris.|]]",
+      "[[image:/images/gaza-22-dec/street-flood.jpg|A flooded street between tents in the rain; a cart carries people through the water.|]]",
+      "III. The hospitals",
+      "The number of aid trucks entering Gaza is reported to have fallen from about 94 a day to 27, a drop of more than 71 per cent. Figures given by Gaza’s authorities on 18 December showed only 290 trucks entering over the previous week, out of 4,200 expected. The Director of Al-Shifa Medical Complex has warned that many patients could die for want of medicines and equipment. Fuel shortages threaten the generators on which the hospitals depend.",
+      "The shortage of neonatal incubators was among the factors in the death of the conjoined twins Ayham and Aysar Dhabban at Al-Shifa, announced last week. They were only days old.",
+      "IV. The Arafat family",
+      "Civil Defence teams have begun recovering the bodies of members of the Arafat family from beneath the rubble of their home in Gaza City. For all the time since the strike, the dead waited.",
+      "[[image:/images/gaza-22-dec/civil-defence.jpg|Civil Defence rescuers on the ruins of a destroyed building in Gaza, with an excavator at work.|]]",
+      "V. What the day shows",
+      "A ceasefire has been declared since October 2025. In Al-Tuffah, in Nuseirat and west of Gaza City, people are still being killed. Those who escape the fire are left to the water and the cold. A tent that cannot keep out rain cannot keep an infant alive, and the materials that could replace it are being held back. This is the genocide continuing under another name.",
+      "This article is based on field reports from The Ceylon Review’s correspondents and the GSF correspondent in Gaza, 22 December 2026. The accounts of deaths, injuries and military activity are as given in those reports and have not been examined by any court. Sources: Al Jazeera, 7 and 18 December 2026; Middle East Eye, 21 December 2026; Arab News, 21 December 2026; WAFA, 22 December 2026; Gulf News, December 2026.",
+    ],
+    authorId: "w-sameera",
+    publishedAt: "December 22, 2026",
+    category: "Human Rights",
+    imageUrl: "/images/gaza-22-dec/street-flood.jpg",
+    readTime: "5 min read",
+    isCurrent: true,
+    isFeatured: false,
+    likes: 0,
+    comments: [],
+    views: 0
+  },
   {
     id: "art-drone-protest-neutrality-complicity",
     title: "Neutral Is Not an Option: Sri Lanka’s Israeli Drone Deal, a Silent Vote at the United Nations, and the Protest at Fort",
