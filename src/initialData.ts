@@ -34,6 +34,17 @@ export const INITIAL_WRITERS: Writer[] = [
     twitter: '',
     location: 'Sri Lanka',
     joinedDate: 'November 2026'
+  },
+  {
+    id: 'w-thanzeela-faraz',
+    name: 'Thanzeela Faraz',
+    role: 'Contributing Writer',
+    bio: 'Thanzeela Faraz is a contributing writer for The Ceylon Review.',
+    avatarUrl: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%237a1f2b'/%3E%3Ctext x='200' y='238' font-family='Georgia,serif' font-size='150' fill='%23f3e9d8' text-anchor='middle'%3ETF%3C/text%3E%3C/svg%3E",
+    email: '',
+    twitter: '',
+    location: 'Sri Lanka',
+    joinedDate: 'December 2026'
   }
 ];
 
@@ -41,7 +52,7 @@ export const INITIAL_WRITERS: Writer[] = [
 // (45 days). No id list needs updating when a new article is added here. Older ones are left
 // alone so an article the editor deletes later does not come back.
 // Articles whose text and photos are kept in code: a copy saved earlier in the browser or the cloud never hides a newer version.
-export const CODE_WINS_IDS = ['art-drone-protest-neutrality-complicity', 'art-gaza-22-december-2026-strikes-tents-hospitals'];
+export const CODE_WINS_IDS = ['art-drone-protest-neutrality-complicity', 'art-gaza-22-december-2026-strikes-tents-hospitals', 'art-when-tourism-crosses-the-line'];
 
 export const isRecentCodeArticle = (a: { publishedAt?: string }): boolean => {
   const t = Date.parse(a.publishedAt || '');
@@ -49,6 +60,53 @@ export const isRecentCodeArticle = (a: { publishedAt?: string }): boolean => {
 };
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    id: "art-when-tourism-crosses-the-line",
+    title: "When Tourism Crosses the Line",
+    subtitle: "Growing concerns over Israeli visitors, foreign business ownership and the rights of local communities",
+    summary: "Residents in Arugam Bay and Hiriketiya have raised concerns about some Israeli visitors, including alleged unauthorised businesses and work without valid permits. The allegations deserve transparent investigation, with the law applied equally to everyone, regardless of nationality.",
+    content: [
+      "Sri Lanka has built its reputation as a welcoming destination for international visitors. Its beaches, surf towns and cultural heritage attract tourists from across the world. However, growing concerns in several coastal communities have raised an important question: when does tourism stop being a positive contribution to a country and become a threat to the rights, livelihoods and security of its residents?",
+      "In recent years, residents in areas including Arugam Bay and Hiriketiya have raised concerns about the conduct and activities of some Israeli visitors. Allegations include unauthorised business operations, employment without valid work permits, visa violations, disruptive behaviour and the establishment of foreign community facilities without the necessary local approvals.",
+      "These concerns should not be dismissed as ordinary disagreements between tourists and residents. They deserve transparent investigation by the relevant authorities, with the law applied equally to everyone, regardless of nationality.",
+      "I. Hiriketiya: Residents demand answers",
+      "In August 2026, residents and Buddhist monks protested in Hiriketiya over the presence of Israeli visitors and the operation of a Chabad House, a Jewish community centre and place of worship. Residents alleged that the establishment lacked the necessary permissions and raised concerns about businesses employing foreign nationals without valid work authorisation.",
+      "According to Arab News, a spokesman for the Dikwella Provincial Secretariat said local authorities were looking into the matter and described the Chabad House as functioning illegally. The authorities’ investigation and any subsequent legal findings are important: allegations must be examined through the proper process.",
+      "Further controversy followed an alleged incident outside the home of a Sri Lankan couple on 6 November 2026. Reports describe a group of Israeli tourists gathering outside the couple’s residence, shouting and behaving in a manner the couple considered threatening.",
+      "Although The Morning reported that police had not received a formal complaint and had yet to establish the facts, the couple’s account has also been shared directly with members of the local community. Residents who say they have spoken personally with the couple have continued to raise the incident. The absence of a formal police complaint does not mean that residents’ accounts should simply be ignored. It does mean that the allegations should be investigated before conclusions are presented as established fact.",
+      "The couple’s experience deserves to be heard, and any intimidation of residents in their own homes should be taken seriously.",
+      "II. A troubling pattern of behaviour",
+      "Another incident attracted widespread attention in November when video footage showed an Israeli tourist pushing a Sri Lankan boat operator into the sea while other visitors appeared to laugh. The footage prompted criticism from members of the public, with the tourists reportedly describing the act as a joke.",
+      "Regardless of the explanation offered, local workers deserve dignity and respect. A person working in the tourism industry should never be treated as though their safety or dignity is less important than a visitor’s entertainment.",
+      "Such incidents can damage the relationship between local communities and the tourism industry, particularly when residents feel that complaints are not being addressed.",
+      "III. This is not only a Sri Lankan concern",
+      "Similar issues have emerged in other tourist destinations.",
+      "In Thailand, authorities launched an investigation into suspected foreign nominee businesses on Koh Phangan. Police reported offences involving 32 companies and the seizure of 45 land plots in one phase of the operation. An Israeli national was among those specifically investigated over alleged use of Thai nominee shareholders to conceal foreign control of property. These were legal allegations and enforcement actions, not proof that all foreign investors—or Israeli investors generally—were involved.",
+      "In the Philippines, immigration authorities arrested ten foreign nationals in Siargao in June 2026. Four were Israeli nationals. The Philippine Bureau of Immigration said some of those arrested had overstayed their visas or worked without the required permits. The operation also involved nationals of several other countries.",
+      "These cases demonstrate that immigration violations and unlawful business arrangements are not merely theoretical concerns. They are matters that authorities in popular tourist destinations are actively investigating.",
+      "IV. Sri Lanka must protect its laws and its people",
+      "On 22 December 2026, Reuters reported that Sri Lanka was preparing tougher action against foreigners who overstay tourist visas or operate tourism businesses without authorisation. The Tourism Development Authority chairman said more than 1,000 foreigners had been arrested during 2026 for visa overstays or suspected links to cybercrime. These arrests involved foreigners of different nationalities and should not be misrepresented as arrests of Israelis.",
+      "The proposed enforcement measures include stronger policing and requirements for tourism businesses to register with local authorities. Such action is necessary if Sri Lanka is to protect legitimate businesses, local employment and the reputation of its tourism industry.",
+      "Foreign visitors have every right to enjoy Sri Lanka, establish lawful businesses where permitted and participate respectfully in local communities. But a tourist visa is not a work permit, and hospitality should never be mistaken for permission to disregard national laws.",
+      "The government should investigate complaints about unlicensed establishments, unauthorised employment, land arrangements and intimidation. It should also communicate the findings publicly so that residents are not left relying on rumours or social media to understand what is happening in their own communities.",
+      "V. Hospitality must never mean surrendering local rights",
+      "Sri Lanka welcomes millions of visitors and depends on tourism for employment, foreign exchange and economic recovery. Protecting that industry means protecting both visitors and the communities that host them.",
+      "The issue is not whether Israelis, or people of any other nationality, should be welcome in Sri Lanka. They should be welcome when they respect the country’s laws and its people. The issue is whether individuals who breach those laws are held accountable, and whether local residents can raise concerns without fear of intimidation or being ignored.",
+      "Sri Lanka’s beaches, villages, businesses and cultural spaces belong within the country’s legal and democratic framework. No foreign visitor or investor should be allowed to operate above the law.",
+      "“Hospitality is a strength of Sri Lanka. It must never come at the expense of the rights, dignity and sovereignty of its people.”",
+      "Editorial note: The article distinguishes allegations, community testimony, official investigations and confirmed enforcement actions. It does not attribute the conduct of particular individuals to an entire nationality. Sources: Arab News — Protests over Israeli presence and alleged illegal activity in Hiriketiya (https://www.arabnews.com/world/buddhist-monks-protest-israeli-presence-illegal-activity-sri-lankan-surfing-spot-2654991); The Morning — Police response to the reported Hiriketiya incident (https://www.themorning.lk/articles/dQI7SWDoHtYoXrlTkqj0); Daily Mirror — Report on the alleged intimidation of the Hiriketiya couple (https://www.dailymirror.lk/breaking-news/Rowdy-Israeli-tourists-spark-concerns-for-Tourist-Industry-in-Hiriketiya/108-356142y); Daily News — Video involving a Sri Lankan boat operator (https://dailynews.lk/2026/11/09/local/1049537/israeli-tourists-pushes-a-sri-lankan-boat-operator-into-the-water-and-claims-it-as-a-joke/); The Nation Thailand — Koh Phangan foreign nominee-business investigation (https://www.nationthailand.com/news/general/40066566); Philippine Bureau of Immigration — Siargao arrests (https://immigration.gov.ph/bi-cracks-down-on-illegal-aliens-in-siargao-10-foreigners-arrested/); Reuters — Sri Lanka’s planned crackdown on visa overstays and illegal tourism businesses (https://www.reuters.com/world/asia-pacific/sri-lanka-crack-down-visa-overstays-illegal-tourism-business-2026-12-22/).",
+    ],
+    authorId: "w-thanzeela-faraz",
+    publishedAt: "December 23, 2026",
+    category: "Community",
+    imageUrl: "/images/tourism/cover.jpg",
+    readTime: "6 min read",
+    isCurrent: true,
+    isFeatured: false,
+    likes: 0,
+    comments: [],
+    views: 0
+  },
   {
     id: "art-gaza-22-december-2026-strikes-tents-hospitals",
     title: "Palestine, 22 December 2026: Strikes Under a Ceasefire, Tents Under Water, and Hospitals Running Short",

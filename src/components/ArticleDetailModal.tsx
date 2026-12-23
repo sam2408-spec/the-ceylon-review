@@ -612,11 +612,11 @@ export default function ArticleDetailModal({
               <div className="md:col-span-9 space-y-6" id="article-content-column">
                 {/* Large Article Photo */}
                 {article.imageUrl && (
-                  <div className={`border border-[#7a1f2b]/30 overflow-hidden mb-6 shadow-lg rounded ${(article.imageUrl.startsWith('/images/drone-protest/') || article.imageUrl.startsWith('/images/gaza-22-dec/')) ? '' : 'max-h-[400px]'}`} id="article-photo-container">
+                  <div className={`border border-[#7a1f2b]/30 overflow-hidden mb-6 shadow-lg rounded ${(article.imageUrl.startsWith('/images/drone-protest/') || article.imageUrl.startsWith('/images/gaza-22-dec/') || article.imageUrl.startsWith('/images/tourism/')) ? '' : 'max-h-[400px]'}`} id="article-photo-container">
                     <img 
                       src={article.imageUrl} 
                       alt={article.title}
-                      className={(article.imageUrl.startsWith('/images/drone-protest/') || article.imageUrl.startsWith('/images/gaza-22-dec/')) ? 'w-full h-auto block' : 'w-full object-cover h-full'}
+                      className={(article.imageUrl.startsWith('/images/drone-protest/') || article.imageUrl.startsWith('/images/gaza-22-dec/') || article.imageUrl.startsWith('/images/tourism/')) ? 'w-full h-auto block' : 'w-full object-cover h-full'}
                       referrerPolicy="no-referrer"
                       onError={(e) => {
                         (e.target as HTMLImageElement).src = fallbackArticleImage;
