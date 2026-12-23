@@ -68,7 +68,7 @@ const FALLBACK = {
  },
  "art-behind-the-screen": {
   "t": "Behind the Screen: Online Harassment of Women and Children in Sri Lanka",
-  "d": "A 2025 UNFPA and UN Women study found that 64% of surveyed survivors of technology-facilitated violence in Sri Lanka withdrew from social media. The National Child Protection Authority recorded 151 and 150 cyberbullying complaints involving nude photographs in 2024 and 2025. Thanzeela Faraz asks what must change."
+  "d": "A 2025 UNFPA and UN Women study found that 64% of surveyed survivors of technology-facilitated violence in Sri Lanka withdrew from social media. The National Child Protection Authority recorded 151 and 150 cyberbullying complaints involving nude photographs in 2024 and 2025. Thanzeela Osman asks what must change."
  }
 };
 
