@@ -34,13 +34,6 @@ import {
 } from './firebase';
 import { onAuthStateChanged, User } from 'firebase/auth';
 
-// Writers defined in code that must show even in browsers that already saved a writer list.
-const CODE_WRITER_IDS = ['w-thanzeela-faraz'];
-function withCodeWriters(list: Writer[], deleted: string[]): Writer[] {
-  const extra = INITIAL_WRITERS.filter(w => CODE_WRITER_IDS.includes(w.id) && !deleted.includes(w.id) && !list.some(x => x.id === w.id));
-  return extra.length ? [...list, ...extra] : list;
-}
-
 export default function App() {
   const [currentUser, setCurrentUser] = useState<User | null>(null);
 
@@ -163,7 +156,7 @@ export default function App() {
     if (customAvatar) {
       loadedWriters = loadedWriters.map(w => (w.id === 'w-sameera' || w.name.toLowerCase().includes('sameera')) ? { ...w, avatarUrl: customAvatar } : w);
     }
-    return withCodeWriters(loadedWriters, deletedWriters);
+    return loadedWriters;
   });
 
   const [bookmarks, setBookmarks] = useState<string[]>(() => {
@@ -336,7 +329,7 @@ export default function App() {
 
           const DEFAULT_SAMEERA_AVATAR = 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400&h=400';
           const customAvatar = localStorage.getItem('the_ceylon_review_custom_sameera_avatar');
-          const finalWriters = withCodeWriters(cleanedWriters.length > 0 ? cleanedWriters : INITIAL_WRITERS.filter(w => !currentDeletedWriters.includes(w.id)), currentDeletedWriters).map(w => {
+          const finalWriters = (cleanedWriters.length > 0 ? cleanedWriters : INITIAL_WRITERS.filter(w => !currentDeletedWriters.includes(w.id))).map(w => {
             if (w.id === 'w-sameera' || w.name.toLowerCase().includes('sameera')) {
               if (w.avatarUrl && w.avatarUrl !== DEFAULT_SAMEERA_AVATAR) {
                 safeStorageSet('the_ceylon_review_custom_sameera_avatar', w.avatarUrl);

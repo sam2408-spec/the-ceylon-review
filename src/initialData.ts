@@ -4,7 +4,7 @@ import { Article, Writer } from './types';
 export const SAMEERA_AVATAR =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%237a1f2b'/%3E%3Ctext x='200' y='238' font-family='Georgia,serif' font-size='150' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ESM%3C/text%3E%3C/svg%3E";
 
-export const THANZEELA_AVATAR = '/images/thanzeela-osman.jpg';
+export const THANZEELA_AVATAR = '/images/thanzeela-faraz.jpg';
 
 export const SAMEERA_BIO =
   'Sameera Mahboobdeen is the founder and Chief Editor of The Ceylon Review, based in Colombo. Her professional background spans criminology, the criminal justice system, forensic medicine and clinical psychology, and she brings that grounding to her reporting on law, human rights and global justice. She took part in a humanitarian mission to Gaza as the first Sri Lankan in an international mission. Through the Review she writes and commissions work that is sourced, plainly stated and attentive to the people behind every figure. She believes that accuracy is a form of respect, and that those who suffer injustice are owed the truth told in full.';
@@ -26,7 +26,7 @@ export const INITIAL_WRITERS: Writer[] = [
   },
   {
     id: 'w-thanzeela-ousman',
-    name: 'Thanzeela Osman',
+    name: 'Thanzeela Faraz',
     role: 'Social Justice Writer',
     bio: THANZEELA_BIO,
     avatarUrl: THANZEELA_AVATAR,
@@ -34,17 +34,6 @@ export const INITIAL_WRITERS: Writer[] = [
     twitter: '',
     location: 'Sri Lanka',
     joinedDate: 'November 2026'
-  },
-  {
-    id: 'w-thanzeela-faraz',
-    name: 'Thanzeela Faraz',
-    role: 'Contributing Writer',
-    bio: 'Thanzeela Faraz is a contributing writer for The Ceylon Review.',
-    avatarUrl: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%237a1f2b'/%3E%3Ctext x='200' y='238' font-family='Georgia,serif' font-size='150' fill='%23f3e9d8' text-anchor='middle'%3ETF%3C/text%3E%3C/svg%3E",
-    email: '',
-    twitter: '',
-    location: 'Sri Lanka',
-    joinedDate: 'December 2026'
   }
 ];
 
@@ -96,7 +85,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "“Hospitality is a strength of Sri Lanka. It must never come at the expense of the rights, dignity and sovereignty of its people.”",
       "Editorial note: The article distinguishes allegations, community testimony, official investigations and confirmed enforcement actions. It does not attribute the conduct of particular individuals to an entire nationality. Sources: Arab News — Protests over Israeli presence and alleged illegal activity in Hiriketiya (https://www.arabnews.com/world/buddhist-monks-protest-israeli-presence-illegal-activity-sri-lankan-surfing-spot-2654991); The Morning — Police response to the reported Hiriketiya incident (https://www.themorning.lk/articles/dQI7SWDoHtYoXrlTkqj0); Daily Mirror — Report on the alleged intimidation of the Hiriketiya couple (https://www.dailymirror.lk/breaking-news/Rowdy-Israeli-tourists-spark-concerns-for-Tourist-Industry-in-Hiriketiya/108-356142y); Daily News — Video involving a Sri Lankan boat operator (https://dailynews.lk/2026/11/09/local/1049537/israeli-tourists-pushes-a-sri-lankan-boat-operator-into-the-water-and-claims-it-as-a-joke/); The Nation Thailand — Koh Phangan foreign nominee-business investigation (https://www.nationthailand.com/news/general/40066566); Philippine Bureau of Immigration — Siargao arrests (https://immigration.gov.ph/bi-cracks-down-on-illegal-aliens-in-siargao-10-foreigners-arrested/); Reuters — Sri Lanka’s planned crackdown on visa overstays and illegal tourism businesses (https://www.reuters.com/world/asia-pacific/sri-lanka-crack-down-visa-overstays-illegal-tourism-business-2026-12-22/).",
     ],
-    authorId: "w-thanzeela-faraz",
+    authorId: "w-thanzeela-ousman",
     publishedAt: "December 23, 2026",
     category: "Community",
     imageUrl: "/images/tourism/cover.jpg",
@@ -1093,8 +1082,8 @@ export const INITIAL_ARTICLES: Article[] = [
   {
     id: "art-behind-the-screen",
     title: "Behind the Screen: Online Harassment of Women and Children in Sri Lanka",
-    subtitle: "An opinion piece by Thanzeela Osman on cyberstalking, sextortion and AI-made images, and why the burden of shame must never fall on the victim.",
-    summary: "A 2025 UNFPA and UN Women study found that 64% of surveyed survivors of technology-facilitated violence in Sri Lanka withdrew from social media. The National Child Protection Authority recorded 151 and 150 cyberbullying complaints involving nude photographs in 2024 and 2025. Thanzeela Osman asks what must change.",
+    subtitle: "An opinion piece by Thanzeela Faraz on cyberstalking, sextortion and AI-made images, and why the burden of shame must never fall on the victim.",
+    summary: "A 2025 UNFPA and UN Women study found that 64% of surveyed survivors of technology-facilitated violence in Sri Lanka withdrew from social media. The National Child Protection Authority recorded 151 and 150 cyberbullying complaints involving nude photographs in 2024 and 2025. Thanzeela Faraz asks what must change.",
     content: [
       "Online harassment, exploitation and abuse of women and children in Sri Lanka is a growing problem, and one that is increasingly difficult to ignore. It reaches far beyond offensive comments. For many victims, the consequences extend well beyond a mobile phone screen.",
       "WHAT ONLINE ABUSE INCLUDES:\nCyberstalking\nSexual harassment\nBlackmail\nImpersonation\nCyberbullying\nThe non-consensual sharing of intimate images\nSexually explicit images created with artificial intelligence, without consent",
@@ -1124,7 +1113,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "WHERE TO GET HELP:\nNational Child Protection Authority (NCPA) child helpline: 1929\nSri Lanka CERT (cybersecurity assistance): 101\nNational Women’s Helpline: 1938\nWomen In Need: winsl.net/our-services\nSri Lanka Police",
       "Responsibility for online harassment must never be placed on the person experiencing it. A woman should not have to abandon social media to feel safe, and a child should never have to fear seeking help because of something a perpetrator has manipulated them into doing.",
       "Online harassment is a matter of human rights, gender equality and child protection. The digital world should be a space where women and children can learn, communicate, express themselves and take part without fear. That requires more than awareness campaigns and occasional arrests. It requires accountability, effective laws, responsible technology companies and a society that stands with survivors rather than judging them.",
-      "This article is an opinion piece by Thanzeela Osman, a writer with The Ceylon Review; the views expressed are the author’s own. It reports published figures from the bodies named and is not legal advice. Sources: National Child Protection Authority, Child abuse and other child related complaints reported to NCPA: Year 2024 (2025), and Child abuse and other child related offence wise (miscellaneous category): Year 2025 (2026); Computer Crimes Act, No. 24 of 2007; Online Safety Act, No. 9 of 2024; Penal Code Ordinance, No. 2 of 1883; UNFPA and UN Women, Research study on technology-facilitated violence experienced by women, girls, LGBTQIA+ persons, and ethnic minorities in Sri Lanka (2025); D. Wijesinghe, “As cyber crimes targeting children rise, authorities seek to raise awareness”, The Sunday Times (1 September 2024); Women In Need, Our services."
+      "This article is an opinion piece by Thanzeela Faraz, a writer with The Ceylon Review; the views expressed are the author’s own. It reports published figures from the bodies named and is not legal advice. Sources: National Child Protection Authority, Child abuse and other child related complaints reported to NCPA: Year 2024 (2025), and Child abuse and other child related offence wise (miscellaneous category): Year 2025 (2026); Computer Crimes Act, No. 24 of 2007; Online Safety Act, No. 9 of 2024; Penal Code Ordinance, No. 2 of 1883; UNFPA and UN Women, Research study on technology-facilitated violence experienced by women, girls, LGBTQIA+ persons, and ethnic minorities in Sri Lanka (2025); D. Wijesinghe, “As cyber crimes targeting children rise, authorities seek to raise awareness”, The Sunday Times (1 September 2024); Women In Need, Our services."
     ],
     authorId: 'w-thanzeela-ousman',
     publishedAt: 'November 24, 2026',
