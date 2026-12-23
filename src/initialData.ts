@@ -34,17 +34,6 @@ export const INITIAL_WRITERS: Writer[] = [
     twitter: '',
     location: 'Sri Lanka',
     joinedDate: 'November 2026'
-  },
-  {
-    id: 'w-thanzeela-faraz',
-    name: 'Thanzeela Faraz',
-    role: 'Contributing Writer',
-    bio: 'Thanzeela Faraz is a contributing writer for The Ceylon Review.',
-    avatarUrl: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%237a1f2b'/%3E%3Ctext x='200' y='238' font-family='Georgia,serif' font-size='150' fill='%23f3e9d8' text-anchor='middle'%3ETF%3C/text%3E%3C/svg%3E",
-    email: '',
-    twitter: '',
-    location: 'Sri Lanka',
-    joinedDate: 'December 2026'
   }
 ];
 
@@ -96,7 +85,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "“Hospitality is a strength of Sri Lanka. It must never come at the expense of the rights, dignity and sovereignty of its people.”",
       "Editorial note: The article distinguishes allegations, community testimony, official investigations and confirmed enforcement actions. It does not attribute the conduct of particular individuals to an entire nationality. Sources: Arab News — Protests over Israeli presence and alleged illegal activity in Hiriketiya (https://www.arabnews.com/world/buddhist-monks-protest-israeli-presence-illegal-activity-sri-lankan-surfing-spot-2654991); The Morning — Police response to the reported Hiriketiya incident (https://www.themorning.lk/articles/dQI7SWDoHtYoXrlTkqj0); Daily Mirror — Report on the alleged intimidation of the Hiriketiya couple (https://www.dailymirror.lk/breaking-news/Rowdy-Israeli-tourists-spark-concerns-for-Tourist-Industry-in-Hiriketiya/108-356142y); Daily News — Video involving a Sri Lankan boat operator (https://dailynews.lk/2026/11/09/local/1049537/israeli-tourists-pushes-a-sri-lankan-boat-operator-into-the-water-and-claims-it-as-a-joke/); The Nation Thailand — Koh Phangan foreign nominee-business investigation (https://www.nationthailand.com/news/general/40066566); Philippine Bureau of Immigration — Siargao arrests (https://immigration.gov.ph/bi-cracks-down-on-illegal-aliens-in-siargao-10-foreigners-arrested/); Reuters — Sri Lanka’s planned crackdown on visa overstays and illegal tourism businesses (https://www.reuters.com/world/asia-pacific/sri-lanka-crack-down-visa-overstays-illegal-tourism-business-2026-12-22/).",
     ],
-    authorId: "w-thanzeela-faraz",
+    authorId: "w-thanzeela-ousman",
     publishedAt: "December 23, 2026",
     category: "Community",
     imageUrl: "/images/tourism/cover.jpg",
