@@ -1728,7 +1728,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "“Let’s be the strength to Cuba.” — slogan chanted outside the US Embassy, Colombo",
       "[[image:/images/colombo-cuba-protest/colombo-protest-01-close-woman-chanting.jpg|A protester chants into the crowd, with placards against the US blockade and “No war on Cuba” behind her.|]]",
       "[[image:/images/colombo-cuba-protest/colombo-protest-02-defend-cuban-revolution.jpg|Women stand beside a sign reading “Defend Cuban Revolution” and Cuban flags at the embassy protest.|]]",
-      "[[video:/images/colombo-cuba-protest/colombo-protest-video.mp4|Protesters and placards outside the US Embassy in Colombo, with police and press at the gate.]]",
+      "[[video:/images/colombo-cuba-protest/colombo-protest-video.mp4|Protesters and placards outside the US Embassy in Colombo, with police and press at the gate. Reported by Sameera Mahboobdeen.]]",
       "[[video:/images/colombo-cuba-protest/colombo-protest-video-2.mp4|Protesters line the road beside the US Embassy in Colombo holding placards, among them “Cuban people are an example to the world” and “No war on Cuba”. Reported by Sameera Mahboobdeen.]]",
       "II. Why they were there",
       "Before dawn on 28 December, US F-35 jets bombed a naval shipyard and a military facility in the port of Havana. About 6,000 people live in the neighbourhood around the shipyard, according to Cuba’s foreign minister.",
