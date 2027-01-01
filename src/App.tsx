@@ -10,6 +10,7 @@ import ArticleDetailModal from './components/ArticleDetailModal';
 import WriterProfileView from './components/WriterProfileView';
 import BookmarksDrawer from './components/BookmarksDrawer';
 import MediaHub from './components/MediaHub';
+import DocumentaryHub from './components/DocumentaryHub';
 import SovereignEditorialDesk from './components/SovereignEditorialDesk';
 import PartnerPanel from './components/PartnerPanel';
 import SocialHandles from './components/SocialHandles';
@@ -172,7 +173,7 @@ export default function App() {
   });
 
   // --- General Navigation / UI State ---
-  const [activeTab, setActiveTab] = useState<string>('current');
+  const [activeTab, setActiveTab] = useState<string>(() => (typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('tab') === 'documentaries') ? 'documentaries' : 'current');
   const [searchTerm, setSearchTerm] = useState<string>('');
   const [selectedCategory, setSelectedCategory] = useState<Category | 'All'>('All');
   const [activeRegion, setActiveRegion] = useState<string | null>(null);
@@ -1183,6 +1184,11 @@ export default function App() {
           {/* MEDIA AND EVENTS HUB */}
           {activeTab === 'media' && (
             <MediaHub isAdmin={effectiveAdminMode} />
+          )}
+
+          {/* DOCUMENTARIES */}
+          {activeTab === 'documentaries' && (
+            <DocumentaryHub articles={articles} onReadArticle={handleReadMore} />
           )}
 
           {/* PRIVACY DEFENSE POLICY TAB */}

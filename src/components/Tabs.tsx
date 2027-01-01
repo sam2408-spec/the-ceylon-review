@@ -1,5 +1,5 @@
 import React from 'react';
-import { Newspaper, UserCircle, Film } from 'lucide-react';
+import { Newspaper, UserCircle, Film, Clapperboard } from 'lucide-react';
 
 interface TabsProps {
   activeTab: string;
@@ -11,6 +11,7 @@ export default function Tabs({ activeTab, setActiveTab }: TabsProps) {
     { id: 'current', label: 'Current News', icon: Newspaper },
     // Archival Ledger hidden until there is archive material (re-add: { id: 'past', label: 'Archival Ledger', icon: Archive }).
     { id: 'media', label: 'Media & Galleries', icon: Film },
+    { id: 'documentaries', label: 'Documentaries', icon: Clapperboard },
     { id: 'writer', label: "Writers' Profiles", icon: UserCircle },
   ];
 
