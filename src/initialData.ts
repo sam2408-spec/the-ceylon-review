@@ -1761,5 +1761,43 @@ export const INITIAL_ARTICLES: Article[] = [
     "likes": 0,
     "comments": [],
     "views": 0
+  },
+  {
+    "id": "art-gaza-new-year-2027-al-khalili-family",
+    "title": "How 2027 Began in Gaza: Seven of One Family Killed on New Year’s Day",
+    "subtitle": "While the world celebrated, seven members of the Al-Khalili family, including two children and a paramedic, were killed when their home in Gaza City was shelled, and at least 14 Palestinians were killed across Gaza on 1 January, according to Palestinian health officials.",
+    "summary": "Seven members of the Al-Khalili family were killed when their home in Gaza City was struck as the new year began, and at least 14 Palestinians were killed across Gaza on 1 January 2027, according to Palestinian health officials. This article sets out what was reported, who the dead were, and the ceasefire context.",
+    "content": [
+      "While the world welcomed 2027 with fireworks and celebration, the year began in Gaza with funerals. Seven members of one family, the Al-Khalili family, were killed when their home in the Tuffah neighbourhood of Gaza City was struck on the night the year turned, according to Palestinian health officials. At least 14 Palestinians were killed across the Gaza Strip on 1 January, among them two children.",
+      "[[image:/images/gaza-new-year-2027/gaza-new-year-poster.jpg|The Ceylon Review poster for 1 January 2027. The portraits are reproduced from a graphic by The Times of Palestine.|]]",
+      "NEW YEAR’S DAY IN GAZA, AT A GLANCE:\nWhere: the Tuffah neighbourhood of Gaza City, and other places across the Gaza Strip\nWhen: minutes before midnight on 31 December 2026, and through 1 January 2027\nFamily killed: seven members of the Al-Khalili family, including two children aged 4 and 15\nTotal killed across Gaza on 1 January: at least 14, according to Palestinian health officials\nCeasefire in place since: October 2025\nReports differ on timing and weapon: Palestinian sources describe artillery shelling minutes before midnight; the Palestinian Medical Relief Society describes an air strike at dawn",
+      "I. The Al-Khalili family",
+      "The Al-Khalili family’s home in the Tuffah neighbourhood of eastern Gaza City was shelled minutes before midnight, according to Palestinian sources and the Palestinian Health Ministry. Seven people were killed. Staff at Al-Shifa Hospital received their bodies, among them a woman and two children, aged four and fifteen.",
+      "WAFA, the Palestinian news agency, named three of the dead as Anwar Yousef Al-Khalili, 65, Yousef Anwar Al-Khalili, 45, and Walid Anwar Al-Khalili, 40.",
+      "Witnesses told reporters in Gaza that Israeli quadcopter drones threatened emergency responders and stopped them from reaching a four-year-old boy trapped in the bombed house. He was recovered dead later.",
+      "“This is the beginning of 2027 for Palestinians, unfortunately.” — Hani Mahmoud, reporting from Gaza",
+      "II. A paramedic among the dead",
+      "Walid Al-Khalili, 40, was a paramedic. The director of the Palestinian Medical Relief Society said he had worked in emergency medical services for about 20 years. The Gaza Medical Aid Association confirmed his death and the deaths of his family members. A man who spent two decades answering other people’s emergencies was killed in his own home, with his family, on the first night of the year.",
+      "III. Across Gaza on 1 January",
+      "Medical sources reported further deaths through the day. Ahmad Khalil Abu Samra, the son of the mayor of Deir al-Balah in central Gaza, was among those killed, and medical sources said Israeli soldiers shot and killed a Palestinian in the Jabalia refugee camp in the north. A drone strike on a vehicle in central Gaza killed three people, according to medical sources.",
+      "The count of the dead changed as the day went on. Reports published on 1 January gave figures from 10 to 15 as bodies were recovered and hospitals reported; the figure of at least 14, given by Palestinian health officials, is used here.",
+      "IV. A ceasefire that has not stopped the killing",
+      "A ceasefire agreement took effect in October 2025, under which Israel agreed to halt its attacks. Since then, Gaza’s Health Ministry has reported between 1,820 and 1,866 Palestinians killed, depending on the tally cited, and at least 6,697 wounded. The same ministry said on 29 December that 75,000 people have been killed in Gaza since the genocide began in October 2023.",
+      "Israel has reported that seven of its soldiers and one private contractor have been killed in Gaza over the same period. On 31 December, Israel’s defence minister, Avigdor Liberman, was reported as saying that Israel had set a deadline of 15 April for armed groups in Gaza to be disarmed, and that after it Israel would have a free hand to act by whatever means it judged necessary.",
+      "V. What is owed to the dead",
+      "A ceasefire under which a family can be killed in its own home on the first night of the year is not a ceasefire that the people of Gaza can live by. Under international humanitarian law, attacks that kill civilians, and that kill medical workers, must be independently investigated, and those responsible must answer for them. That duty does not wait for a deadline in April.",
+      "The names given above are those reported by Palestinian health officials and WAFA. They are the names of people, given so that the first deaths of 2027 in Gaza are recorded as what they were: a family, including two children, killed at home.",
+      "FLOWCHART: Timeline: from the ceasefire to the first night of 2027\nOctober 2025 — A ceasefire agreement takes effect in Gaza\n29 December 2026 — Gaza’s Health Ministry says 75,000 people have been killed since the genocide began\n31 December 2026 — Israel’s defence minister is reported as setting a 15 April deadline for the disarmament of armed groups; minutes before midnight, the Al-Khalili family home in Tuffah, Gaza City, is shelled and seven people are killed\n1 January 2027 — At least 14 Palestinians are killed across Gaza, according to Palestinian health officials",
+      "This article reports the events of 31 December 2026 and 1 January 2027 as published on 1 January 2027, and figures may change as counts are updated. Claims and accounts are attributed to the people and bodies who made them, and where reports differ, the difference is shown. The final section is the publication’s own view. The portraits are reproduced from a graphic by The Times of Palestine. Sources: Palestinian Health Ministry, 1 January 2027; WAFA via Antara, 1 January 2027; Anadolu Agency, 1 January 2027; Al Jazeera, 1 January 2027; Middle East Eye, 1 January 2027; Middle East Monitor, 1 January 2027; Daily Sabah, 1 January 2027; The National, 1 January 2027."
+    ],
+    "authorId": "w-sameera",
+    "publishedAt": "January 1, 2027",
+    "category": "Human Rights",
+    "imageUrl": "/images/gaza-new-year-2027/gaza-new-year-cover.jpg",
+    "readTime": "4 min read",
+    "isCurrent": true,
+    "likes": 0,
+    "comments": [],
+    "views": 0
   }
 ];
